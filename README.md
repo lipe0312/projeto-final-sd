@@ -4,6 +4,8 @@ Projeto prático de Fundamentos de Sistemas Distribuídos (MATA88, UFBA, 2026.2)
 
 Aluno: Filipe Santana (224116485). Equipe de um integrante.
 
+Repositório: https://github.com/lipe0312/projeto-final-sd
+
 Três processos independentes (P1, P2, P3), cada um em seu contêiner, trocam mensagens assíncronas por HTTP. Cada processo mantém um relógio escalar de Lamport e um relógio vetorial, registra os três tipos de evento (interno, envio e recebimento) e mostra no log como os dois relógios mudam a cada evento.
 
 ## Arquitetura
@@ -64,7 +66,7 @@ Essa é a comparação feita em [`analisar.py`](analisar.py).
 Requisitos: Docker com Docker Compose. Para o script de análise, Python 3.8 ou mais novo no host (só biblioteca padrão).
 
 ```sh
-git clone <este repositório>
+git clone https://github.com/lipe0312/projeto-final-sd.git
 cd projeto-final-sd
 
 # modo automático: os processos geram eventos sozinhos
