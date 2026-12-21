@@ -1,0 +1,32 @@
+x-processo: &processo
+  build: ./processo
+  image: sd-relogios-processo
+  init: true
+  environment: &env
+    PROCESSOS: P1,P2,P3
+    AUTO: ${AUTO:-1}
+
+services:
+  p1:
+    <<: *processo
+    container_name: p1
+    environment:
+      <<: *env
+      PID: P1
+    ports: ["5001:5000"]
+
+  p2:
+    <<: *processo
+    container_name: p2
+    environment:
+      <<: *env
+      PID: P2
+    ports: ["5002:5000"]
+
+  p3:
+    <<: *processo
+    container_name: p3
+    environment:
+      <<: *env
+      PID: P3
+    ports: ["5003:5000"]
