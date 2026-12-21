@@ -178,7 +178,7 @@ Variáveis de ambiente do processo: `PID`, `PROCESSOS` (lista na ordem das posi�
 
 ## Uso de IA generativa
 
-Conforme a seção 5 do enunciado: usei uma ferramenta de IA generativa (Claude, da Anthropic) como apoio na escrita do código (serviço Flask, Dockerfile, docker-compose e script de análise) e na redação e revisão deste README. As explicações sobre relógios lógicos partem da atividade de Tempo Lógico e Relógios Lógicos que escrevi para a disciplina, baseada na seção 14.4 do Coulouris et al. Revisei e testei cada arquivo do repositório e explico o código no vídeo.
+Conforme a seção 5 do enunciado: usei uma ferramenta de IA generativa (Claude, da Anthropic) como apoio na escrita do código (serviço Flask, Dockerfile, docker-compose e script de análise) e na redação e revisão deste README. Também usei IA para gerar as imagens e os diagramas dos slides da apresentação e para montar o layout dos slides a partir de templates. As explicações sobre relógios lógicos partem da atividade de Tempo Lógico e Relógios Lógicos que escrevi para a disciplina, baseada na seção 14.4 do Coulouris et al. Revisei e testei cada arquivo do repositório e explico o código no vídeo.
 
 ## Referência
 
